@@ -1,0 +1,10 @@
+pandas
+pyyaml
+requests
+google-auth
+google-cloud-storage
+google-cloud-bigquery
+urllib3
+protobuf
+google-cloud-dataplex
+google-auth

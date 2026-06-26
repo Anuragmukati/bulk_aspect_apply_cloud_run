@@ -1,0 +1,13 @@
+source_type: "gsheet" # Switch between "gcs" or "gsheet"
+
+gcs:
+  bucket_name: "vz-kc-aspect-poc"
+  file_prefix: "vz_kc" # Looks for file_prefix_*_DD_MM_YYYY.csv
+
+gsheets:
+  url: ""
+  user_email: "shivjeet.dyade@onixnet.com"
+
+dataplex:
+  api_retry_total: 3
+  backoff_factor: 1
