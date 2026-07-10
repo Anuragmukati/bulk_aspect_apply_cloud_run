@@ -1,0 +1,4 @@
+scope:
+  - project: dmgcp-del-181
+    dataset: tb_thelook_curated
+    dataset_location: us
