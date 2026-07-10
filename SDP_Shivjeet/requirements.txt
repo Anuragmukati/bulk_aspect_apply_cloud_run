@@ -1,0 +1,7 @@
+functions-framework
+google-cloud-dataplex
+google-cloud-bigquery
+google-cloud-dlp
+google-api-core
+pyyaml
+google-cloud-logging
